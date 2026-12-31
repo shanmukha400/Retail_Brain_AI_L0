@@ -1,0 +1,6 @@
+Store_ID,Store_Name,Report_Status,Report_Count
+CB01,Campus Bakery,Confirmed Zero Sales,2
+CB01,Campus Bakery,Received,258
+FB02,Family Bakery,Missing,2
+FB02,Family Bakery,Needs Reconciliation,2
+FB02,Family Bakery,Received,256

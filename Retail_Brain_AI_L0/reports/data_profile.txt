@@ -1,0 +1,33 @@
+RETAIL BRAIN AI - SOURCE PROFILE
+SYNTHETIC / INVENTED EDUCATIONAL DATA
+Sales rows: 650
+Daily report rows: 520
+Transaction date range: 2026-01-05 to 2026-06-13 (160 distinct dates)
+Report date range: 2026-01-05 to 2026-09-21 (260 distinct dates)
+
+Sales missing values:
+Transaction_ID: 0
+Date: 0
+Store_ID: 0
+Store_Name: 0
+Product: 0
+Sales_Channel: 0
+Quantity: 0
+Unit_Price_INR: 0
+Gross_Sales_INR: 0
+Discount_INR: 0
+Net_Sales_INR: 0
+Payment_Method: 0
+Record_Status: 0
+Review_Note: 646
+
+Report missing values:
+Report_ID: 0
+Report_Date: 0
+Store_ID: 0
+Store_Name: 0
+Report_Status: 0
+Reported_Sales_INR: 2
+Report_Type: 0
+Submission_Time: 2
+Report_Note: 0

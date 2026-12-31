@@ -1,0 +1,3 @@
+Store_ID,Store_Name,Raw_Transaction_Rows,Raw_Gross_Sales_INR,Raw_Discounts_INR,Raw_Net_Sales_INR,Status
+CB01,Campus Bakery,310,85230,4630,80600,PRELIMINARY - UNVERIFIED RAW LEDGER
+FB02,Family Bakery,340,97090,4875,92215,PRELIMINARY - UNVERIFIED RAW LEDGER

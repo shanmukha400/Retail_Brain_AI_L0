@@ -1,0 +1,15 @@
+Report_ID,Report_Date,Store_ID,Store_Name,Report_Status,Reported_Sales_INR,Report_Type,Submission_Time,Report_Note,Week
+RP001,2026-01-05,CB01,Campus Bakery,Received,360.0,Daily Sales,2026-01-05 17:31:00,Daily sales report received.,2026-01-05/2026-01-11
+RP003,2026-01-06,CB01,Campus Bakery,Received,230.0,Daily Sales,2026-01-06 17:32:00,Daily sales report received.,2026-01-05/2026-01-11
+RP005,2026-01-07,CB01,Campus Bakery,Received,350.0,Daily Sales,2026-01-07 17:33:00,Daily sales report received.,2026-01-05/2026-01-11
+RP007,2026-01-08,CB01,Campus Bakery,Received,120.0,Daily Sales,2026-01-08 17:34:00,Daily sales report received.,2026-01-05/2026-01-11
+RP009,2026-01-09,CB01,Campus Bakery,Received,1140.0,Daily Sales,2026-01-09 17:35:00,Daily sales report received.,2026-01-05/2026-01-11
+RP011,2026-01-10,CB01,Campus Bakery,Received,700.0,Daily Sales,2026-01-10 17:36:00,Daily sales report received.,2026-01-05/2026-01-11
+RP013,2026-01-11,CB01,Campus Bakery,Received,550.0,Daily Sales,2026-01-11 17:37:00,Daily sales report received.,2026-01-05/2026-01-11
+RP015,2026-01-12,CB01,Campus Bakery,Received,60.0,Daily Sales,2026-01-12 17:38:00,Daily sales report received.,2026-01-12/2026-01-18
+RP017,2026-01-13,CB01,Campus Bakery,Received,640.0,Daily Sales,2026-01-13 17:39:00,Daily sales report received.,2026-01-12/2026-01-18
+RP019,2026-01-14,CB01,Campus Bakery,Confirmed Zero Sales,0.0,Zero Sales Declaration,2026-01-14 18:05:00,Store manager confirmed no trading; zero sales is explicit.,2026-01-12/2026-01-18
+RP021,2026-01-15,CB01,Campus Bakery,Received,1300.0,Daily Sales,2026-01-15 17:41:00,Daily sales report received.,2026-01-12/2026-01-18
+RP023,2026-01-16,CB01,Campus Bakery,Received,340.0,Daily Sales,2026-01-16 17:42:00,Daily sales report received.,2026-01-12/2026-01-18
+RP025,2026-01-17,CB01,Campus Bakery,Received,300.0,Daily Sales,2026-01-17 17:43:00,Daily sales report received.,2026-01-12/2026-01-18
+RP027,2026-01-18,CB01,Campus Bakery,Received,210.0,Daily Sales,2026-01-18 17:44:00,Daily sales report received.,2026-01-12/2026-01-18

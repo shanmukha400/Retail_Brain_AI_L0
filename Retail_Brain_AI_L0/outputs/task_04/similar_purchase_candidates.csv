@@ -1,0 +1,11 @@
+Transaction_ID,Date,Store_ID,Store_Name,Product,Sales_Channel,Quantity,Unit_Price_INR,Gross_Sales_INR,Discount_INR,Net_Sales_INR,Payment_Method,Record_Status,Review_Note
+TX008,2026-01-06,FB02,Family Bakery,Whole Wheat Bread,Online Orders,5,50,250,40,210,Card,Recorded,
+TX009,2026-01-07,CB01,Campus Bakery,White Bread,Counter Sales,1,40,40,0,40,UPI,Recorded,
+TX010,2026-01-07,CB01,Campus Bakery,White Bread,Counter Sales,1,40,40,0,40,Card,Recorded,
+TX008,2026-01-06,FB02,Family Bakery,Whole Wheat Bread,Online Orders,5,50,250,40,210,Card,Recorded,
+TX018,2026-01-08,FB02,Family Bakery,White Bread,Online Orders,6,40,240,0,240,Cash,Recorded,
+TX065,2026-01-08,FB02,Family Bakery,White Bread,Online Orders,6,40,240,0,240,Cash,Recorded,Similar-looking purchase; separate transaction ID and payment
+TX406,2026-04-15,FB02,Family Bakery,White Bread,Online Orders,5,40,200,30,170,Card,Recorded,
+TX407,2026-04-15,FB02,Family Bakery,White Bread,Online Orders,5,40,200,30,170,Cash,Recorded,
+TX603,2026-06-01,CB01,Campus Bakery,White Bread,Counter Sales,10,40,400,30,370,Card,Recorded,
+TX604,2026-06-01,CB01,Campus Bakery,White Bread,Counter Sales,10,40,400,30,370,Card,Recorded,

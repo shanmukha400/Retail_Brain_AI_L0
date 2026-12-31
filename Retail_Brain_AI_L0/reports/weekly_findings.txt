@@ -1,0 +1,12 @@
+WEEKLY ANALYSIS - SYNTHETIC EDUCATIONAL DATA
+Store: CB01 (Campus Bakery)
+Weeks: 2026-01-05/2026-01-11 and 2026-01-12/2026-01-18
+Inclusion: valid recorded rows only; conflicting IDs and flagged/invalid rows quarantined; exact duplicate copies excluded.
+Week 1 net sales: INR 3,450.00
+Week 2 net sales: INR 2,850.00
+Change: INR -600.00
+Percentage change: -17.39%
+Report coverage in selected scope: {'Received': 13, 'Confirmed Zero Sales': 1}
+Missing reports remain UNKNOWN; confirmed zero reports are explicit zero declarations.
+Transaction-derived sales are a subtotal of valid recorded ledger rows, not proof that no unrecorded sales occurred.
+Verification is a direct recalculation from source rows under the same inclusion rules, not an external audit.

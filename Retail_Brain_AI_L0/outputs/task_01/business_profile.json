@@ -1,0 +1,39 @@
+{
+  "project": "Retail Brain AI - L0 Dataset Preparation",
+  "data_label": "SYNTHETIC / INVENTED EDUCATIONAL DATA",
+  "business_owner": "Nisha (fictional case-study owner)",
+  "stores": {
+    "CB01": "Campus Bakery",
+    "FB02": "Family Bakery"
+  },
+  "products_inr": {
+    "White Bread": 40,
+    "Whole Wheat Bread": 50
+  },
+  "sales_channels": [
+    "Counter Sales",
+    "Online Orders"
+  ],
+  "currency": "INR",
+  "reporting_cutoff": "18:00",
+  "sales_records": 650,
+  "daily_report_records": 520,
+  "transaction_date_range": [
+    "2026-01-05",
+    "2026-06-13"
+  ],
+  "report_date_range": [
+    "2026-01-05",
+    "2026-09-21"
+  ],
+  "rules": [
+    "Gross Sales = Quantity \u00d7 Unit Price",
+    "Net Sales = Gross Sales \u2212 Discount",
+    "Discount must be between zero and gross sales inclusive",
+    "Missing daily reports remain UNKNOWN, never zero",
+    "Confirmed Zero Sales is an explicit reported zero",
+    "Exact full-row duplicate copies are excluded after retaining one copy",
+    "All conflicting rows sharing a reused Transaction_ID are quarantined",
+    "Similar purchases with distinct IDs are not automatically deleted"
+  ]
+}

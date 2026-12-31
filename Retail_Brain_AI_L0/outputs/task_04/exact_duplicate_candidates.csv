@@ -1,0 +1,3 @@
+Transaction_ID,Date,Store_ID,Store_Name,Product,Sales_Channel,Quantity,Unit_Price_INR,Gross_Sales_INR,Discount_INR,Net_Sales_INR,Payment_Method,Record_Status,Review_Note
+TX008,2026-01-06,FB02,Family Bakery,Whole Wheat Bread,Online Orders,5,50,250,40,210,Card,Recorded,
+TX008,2026-01-06,FB02,Family Bakery,Whole Wheat Bread,Online Orders,5,50,250,40,210,Card,Recorded,

@@ -1,0 +1,645 @@
+Transaction_ID,Date,Store_ID,Store_Name,Product,Sales_Channel,Quantity,Unit_Price_INR,Gross_Sales_INR,Discount_INR,Net_Sales_INR,Payment_Method,Record_Status,Review_Note,Source_Row_Number
+TX001,2026-01-05,CB01,Campus Bakery,White Bread,Online Orders,2,40,80,0,80,UPI,Recorded,,2
+TX002,2026-01-05,CB01,Campus Bakery,White Bread,Online Orders,7,40,280,0,280,Cash,Recorded,,3
+TX003,2026-01-05,FB02,Family Bakery,White Bread,Online Orders,8,40,320,30,290,Online,Recorded,,4
+TX004,2026-01-05,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,4,50,200,0,200,Card,Recorded,,5
+TX005,2026-01-06,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,2,50,100,40,60,Online,Recorded,,6
+TX006,2026-01-06,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,4,50,200,30,170,UPI,Recorded,,7
+TX007,2026-01-06,FB02,Family Bakery,White Bread,Counter Sales,2,40,80,0,80,UPI,Recorded,,8
+TX008,2026-01-06,FB02,Family Bakery,Whole Wheat Bread,Online Orders,5,50,250,40,210,Card,Recorded,,9
+TX009,2026-01-07,CB01,Campus Bakery,White Bread,Counter Sales,1,40,40,0,40,UPI,Recorded,,10
+TX010,2026-01-07,CB01,Campus Bakery,White Bread,Counter Sales,1,40,40,0,40,Card,Recorded,,11
+TX011,2026-01-07,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,6,50,300,30,270,Online,Recorded,,12
+TX012,2026-01-07,FB02,Family Bakery,White Bread,Online Orders,7,40,280,0,280,UPI,Recorded,,13
+TX013,2026-01-07,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,3,50,150,30,120,Online,Recorded,,15
+TX014,2026-01-07,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,2,50,100,30,70,Cash,Recorded,,16
+TX015,2026-01-08,CB01,Campus Bakery,White Bread,Online Orders,3,40,120,0,120,Cash,Recorded,,17
+TX016,2026-01-08,CB01,Campus Bakery,White Bread,Online Orders,1,40,40,40,0,Card,Recorded,,18
+TX017,2026-01-08,FB02,Family Bakery,Whole Wheat Bread,Online Orders,1,50,50,40,10,UPI,Recorded,,19
+TX018,2026-01-08,FB02,Family Bakery,White Bread,Online Orders,6,40,240,0,240,Cash,Recorded,,20
+TX019,2026-01-09,CB01,Campus Bakery,White Bread,Counter Sales,30,40,1200,100,1100,Card,Recorded,,21
+TX020,2026-01-09,CB01,Campus Bakery,White Bread,Online Orders,1,40,40,0,40,UPI,Recorded,,22
+TX021,2026-01-09,FB02,Family Bakery,White Bread,Counter Sales,3,40,120,0,120,UPI,Recorded,,23
+TX022,2026-01-09,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,7,50,350,0,350,Cash,Recorded,,24
+TX023,2026-01-10,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,4,50,200,0,200,UPI,Recorded,,25
+TX024,2026-01-10,CB01,Campus Bakery,White Bread,Counter Sales,5,40,200,0,200,Online,Recorded,,26
+TX025,2026-01-10,CB01,Campus Bakery,White Bread,Counter Sales,8,40,320,20,300,Cash,Recorded,,28
+TX026,2026-01-10,FB02,Family Bakery,White Bread,Counter Sales,5,40,200,20,180,Cash,Recorded,,29
+TX027,2026-01-10,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,6,50,300,30,270,Card,Recorded,,30
+TX028,2026-01-10,FB02,Family Bakery,White Bread,Counter Sales,1,40,40,0,40,Cash,Recorded,,31
+TX029,2026-01-11,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,5,50,250,20,230,Online,Recorded,,32
+TX030,2026-01-11,CB01,Campus Bakery,White Bread,Counter Sales,8,40,320,0,320,Cash,Recorded,,33
+TX031,2026-01-11,FB02,Family Bakery,White Bread,Online Orders,1,40,40,0,40,Card,Recorded,,34
+TX032,2026-01-11,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,1,50,50,0,50,UPI,Recorded,,35
+TX033,2026-01-12,CB01,Campus Bakery,White Bread,Online Orders,2,40,80,30,50,Card,Recorded,,36
+TX034,2026-01-12,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,1,50,50,40,10,UPI,Recorded,,37
+TX035,2026-01-12,FB02,Family Bakery,Whole Wheat Bread,Online Orders,7,50,350,0,350,Cash,Recorded,,38
+TX036,2026-01-12,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,8,50,400,0,400,UPI,Recorded,,39
+TX037,2026-01-13,CB01,Campus Bakery,White Bread,Online Orders,8,40,320,0,320,Online,Recorded,,40
+TX038,2026-01-13,CB01,Campus Bakery,White Bread,Counter Sales,6,40,240,0,240,Cash,Recorded,,41
+TX039,2026-01-13,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,2,50,100,20,80,UPI,Recorded,,42
+TX040,2026-01-13,FB02,Family Bakery,White Bread,Online Orders,1,40,40,0,40,Card,Recorded,,43
+TX042,2026-01-13,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,7,50,350,20,330,Card,Recorded,,45
+TX045,2026-01-14,FB02,Family Bakery,Whole Wheat Bread,Online Orders,3,50,150,40,110,Cash,Recorded,,46
+TX046,2026-01-14,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,4,50,200,0,200,Online,Recorded,,47
+TX047,2026-01-15,CB01,Campus Bakery,White Bread,Online Orders,30,40,1200,100,1100,UPI,Recorded,,48
+TX048,2026-01-15,CB01,Campus Bakery,White Bread,Counter Sales,5,40,200,0,200,Cash,Recorded,,49
+TX049,2026-01-15,FB02,Family Bakery,White Bread,Online Orders,5,40,200,0,200,Card,Recorded,,50
+TX050,2026-01-15,FB02,Family Bakery,White Bread,Counter Sales,5,40,200,0,200,Cash,Recorded,,51
+TX051,2026-01-16,CB01,Campus Bakery,White Bread,Online Orders,2,40,80,20,60,Cash,Recorded,,52
+TX053,2026-01-16,CB01,Campus Bakery,White Bread,Online Orders,7,40,280,0,280,Online,Recorded,,54
+TX054,2026-01-16,FB02,Family Bakery,Whole Wheat Bread,Online Orders,3,50,150,0,150,UPI,Recorded,,55
+TX055,2026-01-16,FB02,Family Bakery,White Bread,Online Orders,2,40,80,0,80,Online,Recorded,,56
+TX056,2026-01-16,FB02,Family Bakery,Whole Wheat Bread,Online Orders,2,50,100,0,100,Cash,Recorded,,57
+TX057,2026-01-17,CB01,Campus Bakery,White Bread,Counter Sales,5,40,200,0,200,Card,Recorded,,58
+TX058,2026-01-17,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,2,50,100,0,100,UPI,Recorded,,59
+TX059,2026-01-17,FB02,Family Bakery,White Bread,Online Orders,5,40,200,0,200,Cash,Recorded,,60
+TX060,2026-01-17,FB02,Family Bakery,Whole Wheat Bread,Online Orders,3,50,150,0,150,UPI,Recorded,,61
+TX061,2026-01-18,CB01,Campus Bakery,White Bread,Counter Sales,1,40,40,0,40,Card,Recorded,,62
+TX062,2026-01-18,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,4,50,200,30,170,Online,Recorded,,63
+TX063,2026-01-18,FB02,Family Bakery,Whole Wheat Bread,Online Orders,1,50,50,40,10,UPI,Recorded,,64
+TX066,2026-01-19,CB01,Campus Bakery,White Bread,Online Orders,4,40,160,0,160,Card,Recorded,,67
+TX067,2026-01-19,FB02,Family Bakery,Whole Wheat Bread,Online Orders,12,50,600,10,590,Online,Recorded,,68
+TX068,2026-01-19,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,6,50,300,0,300,Cash,Recorded,,69
+TX069,2026-01-20,CB01,Campus Bakery,White Bread,Online Orders,6,40,240,10,230,Online,Recorded,,70
+TX070,2026-01-20,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,2,50,100,0,100,UPI,Recorded,,71
+TX071,2026-01-21,CB01,Campus Bakery,White Bread,Online Orders,4,40,160,20,140,UPI,Recorded,,72
+TX072,2026-01-21,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,1,50,50,0,50,Online,Recorded,,73
+TX073,2026-01-21,FB02,Family Bakery,White Bread,Online Orders,11,40,440,10,430,Online,Recorded,,74
+TX074,2026-01-21,FB02,Family Bakery,White Bread,Counter Sales,12,40,480,0,480,Online,Recorded,,75
+TX075,2026-01-22,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,10,50,500,0,500,Online,Recorded,,76
+TX076,2026-01-22,FB02,Family Bakery,Whole Wheat Bread,Online Orders,9,50,450,0,450,Card,Recorded,,77
+TX077,2026-01-22,FB02,Family Bakery,Whole Wheat Bread,Online Orders,11,50,550,40,510,Card,Recorded,,78
+TX078,2026-01-22,FB02,Family Bakery,White Bread,Counter Sales,8,40,320,0,320,Online,Recorded,,79
+TX079,2026-01-23,CB01,Campus Bakery,White Bread,Counter Sales,4,40,160,20,140,UPI,Recorded,,80
+TX080,2026-01-23,CB01,Campus Bakery,White Bread,Online Orders,3,40,120,20,100,Online,Recorded,,81
+TX081,2026-01-23,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,1,50,50,10,40,Cash,Recorded,,82
+TX082,2026-01-23,FB02,Family Bakery,White Bread,Counter Sales,6,40,240,30,210,UPI,Recorded,,83
+TX083,2026-01-24,CB01,Campus Bakery,White Bread,Counter Sales,3,40,120,10,110,Cash,Recorded,,84
+TX084,2026-01-24,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,4,50,200,10,190,Online,Recorded,,85
+TX085,2026-01-24,FB02,Family Bakery,Whole Wheat Bread,Online Orders,10,50,500,0,500,Card,Recorded,,86
+TX086,2026-01-25,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,10,50,500,0,500,Cash,Recorded,,87
+TX087,2026-01-25,CB01,Campus Bakery,White Bread,Counter Sales,12,40,480,10,470,Online,Recorded,,88
+TX088,2026-01-25,FB02,Family Bakery,White Bread,Online Orders,11,40,440,0,440,Online,Recorded,,89
+TX089,2026-01-26,CB01,Campus Bakery,White Bread,Online Orders,6,40,240,0,240,Online,Recorded,,90
+TX090,2026-01-26,CB01,Campus Bakery,White Bread,Counter Sales,3,40,120,40,80,Card,Recorded,,91
+TX091,2026-01-26,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,3,50,150,10,140,Online,Recorded,,92
+TX092,2026-01-26,FB02,Family Bakery,Whole Wheat Bread,Online Orders,7,50,350,40,310,UPI,Recorded,,93
+TX093,2026-01-26,FB02,Family Bakery,Whole Wheat Bread,Online Orders,2,50,100,30,70,UPI,Recorded,,94
+TX094,2026-01-27,CB01,Campus Bakery,White Bread,Counter Sales,6,40,240,20,220,Cash,Recorded,,95
+TX095,2026-01-27,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,2,50,100,0,100,Card,Recorded,,96
+TX096,2026-01-27,FB02,Family Bakery,Whole Wheat Bread,Online Orders,9,50,450,10,440,Card,Recorded,,97
+TX097,2026-01-28,CB01,Campus Bakery,White Bread,Counter Sales,4,40,160,0,160,Cash,Recorded,,98
+TX098,2026-01-28,FB02,Family Bakery,Whole Wheat Bread,Online Orders,4,50,200,0,200,UPI,Recorded,,99
+TX099,2026-01-28,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,11,50,550,20,530,Online,Recorded,,100
+TX100,2026-01-28,FB02,Family Bakery,Whole Wheat Bread,Online Orders,8,50,400,10,390,UPI,Recorded,,101
+TX101,2026-01-29,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,2,50,100,30,70,Online,Recorded,,102
+TX102,2026-01-29,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,9,50,450,10,440,UPI,Recorded,,103
+TX103,2026-01-29,FB02,Family Bakery,Whole Wheat Bread,Online Orders,5,50,250,30,220,Cash,Recorded,,104
+TX104,2026-01-29,FB02,Family Bakery,White Bread,Online Orders,11,40,440,0,440,Online,Recorded,,105
+TX105,2026-01-30,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,6,50,300,20,280,Card,Recorded,,106
+TX106,2026-01-30,CB01,Campus Bakery,White Bread,Counter Sales,1,40,40,10,30,UPI,Recorded,,107
+TX107,2026-01-30,FB02,Family Bakery,White Bread,Online Orders,7,40,280,40,240,Card,Recorded,,108
+TX108,2026-01-30,FB02,Family Bakery,White Bread,Online Orders,5,40,200,40,160,Cash,Recorded,,109
+TX109,2026-01-31,CB01,Campus Bakery,White Bread,Counter Sales,3,40,120,0,120,UPI,Recorded,,110
+TX110,2026-01-31,CB01,Campus Bakery,White Bread,Counter Sales,12,40,480,0,480,Card,Recorded,,111
+TX111,2026-01-31,CB01,Campus Bakery,White Bread,Online Orders,3,40,120,40,80,Card,Recorded,,112
+TX112,2026-01-31,FB02,Family Bakery,Whole Wheat Bread,Online Orders,12,50,600,20,580,Card,Recorded,,113
+TX113,2026-01-31,FB02,Family Bakery,Whole Wheat Bread,Online Orders,8,50,400,20,380,Card,Recorded,,114
+TX114,2026-02-01,CB01,Campus Bakery,White Bread,Online Orders,8,40,320,30,290,Cash,Recorded,,115
+TX115,2026-02-01,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,5,50,250,30,220,Online,Recorded,,116
+TX116,2026-02-01,FB02,Family Bakery,White Bread,Counter Sales,2,40,80,0,80,UPI,Recorded,,117
+TX117,2026-02-01,FB02,Family Bakery,White Bread,Online Orders,8,40,320,0,320,Online,Recorded,,118
+TX118,2026-02-01,FB02,Family Bakery,Whole Wheat Bread,Online Orders,1,50,50,0,50,UPI,Recorded,,119
+TX119,2026-02-02,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,6,50,300,0,300,UPI,Recorded,,120
+TX120,2026-02-02,FB02,Family Bakery,White Bread,Online Orders,7,40,280,30,250,Cash,Recorded,,121
+TX121,2026-02-02,FB02,Family Bakery,Whole Wheat Bread,Online Orders,6,50,300,10,290,UPI,Recorded,,122
+TX122,2026-02-03,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,4,50,200,0,200,Online,Recorded,,123
+TX123,2026-02-03,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,7,50,350,0,350,Cash,Recorded,,124
+TX124,2026-02-03,FB02,Family Bakery,White Bread,Online Orders,11,40,440,0,440,Cash,Recorded,,125
+TX125,2026-02-03,FB02,Family Bakery,White Bread,Counter Sales,5,40,200,30,170,UPI,Recorded,,126
+TX126,2026-02-03,FB02,Family Bakery,Whole Wheat Bread,Online Orders,8,50,400,0,400,Cash,Recorded,,127
+TX127,2026-02-04,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,4,50,200,0,200,Cash,Recorded,,128
+TX128,2026-02-04,CB01,Campus Bakery,White Bread,Counter Sales,9,40,360,0,360,Cash,Recorded,,129
+TX129,2026-02-04,FB02,Family Bakery,White Bread,Counter Sales,3,40,120,0,120,Online,Recorded,,130
+TX130,2026-02-04,FB02,Family Bakery,White Bread,Online Orders,5,40,200,20,180,Cash,Recorded,,131
+TX131,2026-02-05,CB01,Campus Bakery,White Bread,Counter Sales,9,40,360,0,360,Card,Recorded,,132
+TX132,2026-02-05,CB01,Campus Bakery,White Bread,Online Orders,8,40,320,40,280,UPI,Recorded,,133
+TX133,2026-02-05,FB02,Family Bakery,Whole Wheat Bread,Online Orders,5,50,250,0,250,Cash,Recorded,,134
+TX134,2026-02-05,FB02,Family Bakery,Whole Wheat Bread,Online Orders,1,50,50,30,20,UPI,Recorded,,135
+TX135,2026-02-06,CB01,Campus Bakery,White Bread,Online Orders,2,40,80,30,50,Card,Recorded,,136
+TX136,2026-02-06,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,10,50,500,30,470,Cash,Recorded,,137
+TX137,2026-02-06,FB02,Family Bakery,White Bread,Online Orders,2,40,80,0,80,Online,Recorded,,138
+TX138,2026-02-07,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,4,50,200,0,200,Cash,Recorded,,139
+TX139,2026-02-07,CB01,Campus Bakery,White Bread,Online Orders,2,40,80,30,50,UPI,Recorded,,140
+TX140,2026-02-07,FB02,Family Bakery,White Bread,Counter Sales,12,40,480,10,470,Cash,Recorded,,141
+TX141,2026-02-07,FB02,Family Bakery,Whole Wheat Bread,Online Orders,2,50,100,30,70,Cash,Recorded,,142
+TX142,2026-02-08,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,6,50,300,10,290,Card,Recorded,,143
+TX143,2026-02-08,FB02,Family Bakery,White Bread,Online Orders,12,40,480,20,460,Online,Recorded,,144
+TX144,2026-02-09,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,6,50,300,30,270,Card,Recorded,,145
+TX145,2026-02-09,FB02,Family Bakery,White Bread,Counter Sales,3,40,120,0,120,Cash,Recorded,,146
+TX146,2026-02-09,FB02,Family Bakery,White Bread,Online Orders,5,40,200,0,200,Online,Recorded,,147
+TX147,2026-02-10,CB01,Campus Bakery,White Bread,Counter Sales,4,40,160,40,120,Card,Recorded,,148
+TX148,2026-02-10,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,7,50,350,20,330,Card,Recorded,,149
+TX149,2026-02-10,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,4,50,200,20,180,Cash,Recorded,,150
+TX150,2026-02-11,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,10,50,500,0,500,Online,Recorded,,151
+TX151,2026-02-11,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,4,50,200,10,190,Card,Recorded,,152
+TX152,2026-02-11,CB01,Campus Bakery,White Bread,Online Orders,4,40,160,0,160,Online,Recorded,,153
+TX153,2026-02-11,FB02,Family Bakery,White Bread,Counter Sales,5,40,200,0,200,UPI,Recorded,,154
+TX154,2026-02-11,FB02,Family Bakery,White Bread,Counter Sales,8,40,320,40,280,Online,Recorded,,155
+TX155,2026-02-12,CB01,Campus Bakery,White Bread,Online Orders,4,40,160,0,160,Card,Recorded,,156
+TX156,2026-02-12,CB01,Campus Bakery,White Bread,Counter Sales,4,40,160,0,160,Card,Recorded,,157
+TX157,2026-02-12,FB02,Family Bakery,White Bread,Online Orders,2,40,80,0,80,Card,Recorded,,158
+TX158,2026-02-12,FB02,Family Bakery,Whole Wheat Bread,Online Orders,11,50,550,0,550,UPI,Recorded,,159
+TX159,2026-02-13,CB01,Campus Bakery,White Bread,Counter Sales,2,40,80,0,80,Online,Recorded,,160
+TX160,2026-02-13,FB02,Family Bakery,White Bread,Online Orders,5,40,200,0,200,Online,Recorded,,161
+TX161,2026-02-14,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,10,50,500,30,470,Card,Recorded,,162
+TX162,2026-02-14,FB02,Family Bakery,White Bread,Online Orders,6,40,240,0,240,UPI,Recorded,,163
+TX163,2026-02-14,FB02,Family Bakery,White Bread,Online Orders,1,40,40,30,10,Cash,Recorded,,164
+TX164,2026-02-15,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,12,50,600,10,590,Card,Recorded,,165
+TX165,2026-02-15,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,2,50,100,40,60,Cash,Recorded,,166
+TX166,2026-02-15,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,6,50,300,20,280,Card,Recorded,,167
+TX167,2026-02-16,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,10,50,500,0,500,Online,Recorded,,168
+TX168,2026-02-16,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,6,50,300,40,260,Online,Recorded,,169
+TX169,2026-02-16,FB02,Family Bakery,White Bread,Online Orders,2,40,80,0,80,UPI,Recorded,,170
+TX170,2026-02-16,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,12,50,600,0,600,Online,Recorded,,171
+TX171,2026-02-16,FB02,Family Bakery,Whole Wheat Bread,Online Orders,12,50,600,10,590,UPI,Recorded,,172
+TX172,2026-02-17,CB01,Campus Bakery,White Bread,Online Orders,8,40,320,40,280,Online,Recorded,,173
+TX173,2026-02-17,FB02,Family Bakery,White Bread,Online Orders,9,40,360,0,360,Online,Recorded,,174
+TX174,2026-02-17,FB02,Family Bakery,Whole Wheat Bread,Online Orders,1,50,50,30,20,UPI,Recorded,,175
+TX175,2026-02-18,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,2,50,100,0,100,Card,Recorded,,176
+TX176,2026-02-18,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,1,50,50,0,50,Card,Recorded,,177
+TX177,2026-02-18,FB02,Family Bakery,White Bread,Counter Sales,4,40,160,30,130,Cash,Recorded,,178
+TX178,2026-02-19,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,5,50,250,10,240,Online,Recorded,,179
+TX179,2026-02-19,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,11,50,550,10,540,UPI,Recorded,,180
+TX180,2026-02-19,FB02,Family Bakery,White Bread,Online Orders,6,40,240,0,240,Card,Recorded,,181
+TX181,2026-02-19,FB02,Family Bakery,Whole Wheat Bread,Online Orders,9,50,450,0,450,UPI,Recorded,,182
+TX182,2026-02-19,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,9,50,450,10,440,Cash,Recorded,,183
+TX183,2026-02-20,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,10,50,500,40,460,Cash,Recorded,,184
+TX184,2026-02-20,CB01,Campus Bakery,White Bread,Online Orders,9,40,360,30,330,Cash,Recorded,,185
+TX185,2026-02-20,FB02,Family Bakery,Whole Wheat Bread,Online Orders,12,50,600,10,590,UPI,Recorded,,186
+TX186,2026-02-20,FB02,Family Bakery,White Bread,Online Orders,9,40,360,20,340,Online,Recorded,,187
+TX187,2026-02-21,CB01,Campus Bakery,White Bread,Online Orders,1,40,40,40,0,Cash,Recorded,,188
+TX188,2026-02-21,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,8,50,400,0,400,UPI,Recorded,,189
+TX189,2026-02-21,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,5,50,250,0,250,Card,Recorded,,190
+TX190,2026-02-21,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,4,50,200,0,200,UPI,Recorded,,191
+TX191,2026-02-22,CB01,Campus Bakery,White Bread,Online Orders,6,40,240,30,210,Cash,Recorded,,192
+TX192,2026-02-22,FB02,Family Bakery,Whole Wheat Bread,Online Orders,11,50,550,0,550,UPI,Recorded,,193
+TX193,2026-02-23,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,7,50,350,0,350,UPI,Recorded,,194
+TX194,2026-02-23,CB01,Campus Bakery,White Bread,Counter Sales,2,40,80,30,50,Cash,Recorded,,195
+TX195,2026-02-23,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,3,50,150,0,150,Online,Recorded,,196
+TX196,2026-02-23,FB02,Family Bakery,White Bread,Online Orders,1,40,40,0,40,Card,Recorded,,197
+TX197,2026-02-24,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,3,50,150,0,150,Online,Recorded,,198
+TX198,2026-02-24,CB01,Campus Bakery,White Bread,Counter Sales,2,40,80,10,70,Cash,Recorded,,199
+TX199,2026-02-24,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,5,50,250,0,250,UPI,Recorded,,200
+TX200,2026-02-24,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,6,50,300,30,270,Online,Recorded,,201
+TX201,2026-02-24,FB02,Family Bakery,Whole Wheat Bread,Online Orders,6,50,300,30,270,UPI,Recorded,,202
+TX202,2026-02-24,FB02,Family Bakery,White Bread,Online Orders,12,40,480,20,460,Online,Recorded,,203
+TX203,2026-02-25,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,11,50,550,0,550,Online,Recorded,,204
+TX204,2026-02-25,CB01,Campus Bakery,White Bread,Counter Sales,3,40,120,10,110,Cash,Recorded,,205
+TX205,2026-02-25,FB02,Family Bakery,White Bread,Online Orders,12,40,480,0,480,Card,Recorded,,206
+TX206,2026-02-25,FB02,Family Bakery,White Bread,Counter Sales,6,40,240,0,240,Cash,Recorded,,207
+TX207,2026-02-26,CB01,Campus Bakery,White Bread,Online Orders,1,40,40,40,0,Card,Recorded,,208
+TX208,2026-02-26,CB01,Campus Bakery,White Bread,Counter Sales,3,40,120,0,120,Online,Recorded,,209
+TX209,2026-02-26,CB01,Campus Bakery,White Bread,Counter Sales,11,40,440,0,440,Cash,Recorded,,210
+TX210,2026-02-26,FB02,Family Bakery,White Bread,Counter Sales,8,40,320,0,320,UPI,Recorded,,211
+TX211,2026-02-26,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,5,50,250,10,240,Card,Recorded,,212
+TX212,2026-02-27,CB01,Campus Bakery,White Bread,Counter Sales,7,40,280,30,250,Cash,Recorded,,213
+TX213,2026-02-27,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,6,50,300,0,300,Online,Recorded,,214
+TX214,2026-02-28,CB01,Campus Bakery,White Bread,Counter Sales,1,40,40,0,40,Online,Recorded,,215
+TX215,2026-02-28,CB01,Campus Bakery,White Bread,Online Orders,12,40,480,0,480,Online,Recorded,,216
+TX216,2026-02-28,FB02,Family Bakery,Whole Wheat Bread,Online Orders,2,50,100,40,60,Online,Recorded,,217
+TX217,2026-02-28,FB02,Family Bakery,White Bread,Online Orders,3,40,120,30,90,Online,Recorded,,218
+TX218,2026-03-01,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,2,50,100,30,70,Card,Recorded,,219
+TX219,2026-03-01,CB01,Campus Bakery,White Bread,Online Orders,3,40,120,0,120,Card,Recorded,,220
+TX220,2026-03-01,FB02,Family Bakery,White Bread,Counter Sales,6,40,240,10,230,Cash,Recorded,,221
+TX221,2026-03-02,CB01,Campus Bakery,White Bread,Counter Sales,1,40,40,20,20,Cash,Recorded,,222
+TX222,2026-03-02,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,4,50,200,10,190,Cash,Recorded,,223
+TX223,2026-03-02,FB02,Family Bakery,Whole Wheat Bread,Online Orders,9,50,450,0,450,Card,Recorded,,224
+TX224,2026-03-03,CB01,Campus Bakery,White Bread,Online Orders,1,40,40,0,40,Online,Recorded,,225
+TX225,2026-03-03,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,5,50,250,40,210,UPI,Recorded,,226
+TX226,2026-03-03,FB02,Family Bakery,White Bread,Online Orders,11,40,440,40,400,UPI,Recorded,,227
+TX227,2026-03-03,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,3,50,150,30,120,Card,Recorded,,228
+TX228,2026-03-04,CB01,Campus Bakery,White Bread,Online Orders,12,40,480,0,480,Cash,Recorded,,229
+TX229,2026-03-04,CB01,Campus Bakery,White Bread,Online Orders,1,40,40,0,40,UPI,Recorded,,230
+TX230,2026-03-04,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,2,50,100,20,80,Online,Recorded,,231
+TX231,2026-03-04,FB02,Family Bakery,Whole Wheat Bread,Online Orders,6,50,300,0,300,Online,Recorded,,232
+TX232,2026-03-04,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,8,50,400,30,370,Online,Recorded,,233
+TX233,2026-03-04,FB02,Family Bakery,White Bread,Online Orders,3,40,120,0,120,Online,Recorded,,234
+TX234,2026-03-05,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,11,50,550,40,510,Cash,Recorded,,235
+TX235,2026-03-05,FB02,Family Bakery,White Bread,Online Orders,4,40,160,10,150,Online,Recorded,,236
+TX236,2026-03-05,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,6,50,300,20,280,Cash,Recorded,,237
+TX237,2026-03-06,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,1,50,50,30,20,Online,Recorded,,238
+TX238,2026-03-06,CB01,Campus Bakery,White Bread,Online Orders,7,40,280,10,270,Online,Recorded,,239
+TX239,2026-03-06,FB02,Family Bakery,Whole Wheat Bread,Online Orders,3,50,150,0,150,Card,Recorded,,240
+TX240,2026-03-06,FB02,Family Bakery,White Bread,Online Orders,8,40,320,0,320,Card,Recorded,,241
+TX241,2026-03-07,CB01,Campus Bakery,White Bread,Online Orders,6,40,240,0,240,Cash,Recorded,,242
+TX242,2026-03-07,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,7,50,350,40,310,UPI,Recorded,,243
+TX243,2026-03-07,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,9,50,450,0,450,Cash,Recorded,,244
+TX244,2026-03-07,FB02,Family Bakery,White Bread,Counter Sales,2,40,80,40,40,UPI,Recorded,,245
+TX245,2026-03-07,FB02,Family Bakery,White Bread,Counter Sales,4,40,160,40,120,Online,Recorded,,246
+TX246,2026-03-08,CB01,Campus Bakery,White Bread,Online Orders,11,40,440,0,440,Cash,Recorded,,247
+TX247,2026-03-08,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,4,50,200,0,200,Cash,Recorded,,248
+TX248,2026-03-08,FB02,Family Bakery,White Bread,Counter Sales,10,40,400,30,370,Card,Recorded,,249
+TX249,2026-03-08,FB02,Family Bakery,White Bread,Counter Sales,7,40,280,0,280,Cash,Recorded,,250
+TX250,2026-03-09,CB01,Campus Bakery,White Bread,Counter Sales,7,40,280,20,260,Card,Recorded,,251
+TX251,2026-03-09,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,5,50,250,40,210,Card,Recorded,,252
+TX252,2026-03-09,FB02,Family Bakery,Whole Wheat Bread,Online Orders,9,50,450,30,420,UPI,Recorded,,253
+TX253,2026-03-09,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,5,50,250,40,210,UPI,Recorded,,254
+TX254,2026-03-10,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,6,50,300,10,290,UPI,Recorded,,255
+TX255,2026-03-10,FB02,Family Bakery,White Bread,Online Orders,5,40,200,10,190,UPI,Recorded,,256
+TX256,2026-03-10,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,10,50,500,10,490,Online,Recorded,,257
+TX257,2026-03-10,FB02,Family Bakery,White Bread,Counter Sales,10,40,400,40,360,Card,Recorded,,258
+TX258,2026-03-11,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,7,50,350,10,340,Card,Recorded,,259
+TX259,2026-03-11,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,10,50,500,20,480,Cash,Recorded,,260
+TX260,2026-03-11,CB01,Campus Bakery,White Bread,Counter Sales,6,40,240,10,230,Card,Recorded,,261
+TX261,2026-03-11,FB02,Family Bakery,Whole Wheat Bread,Online Orders,1,50,50,0,50,Card,Recorded,,262
+TX262,2026-03-11,FB02,Family Bakery,White Bread,Online Orders,8,40,320,0,320,Card,Recorded,,263
+TX263,2026-03-12,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,8,50,400,0,400,Card,Recorded,,264
+TX264,2026-03-12,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,9,50,450,40,410,UPI,Recorded,,265
+TX265,2026-03-12,FB02,Family Bakery,White Bread,Counter Sales,1,40,40,0,40,UPI,Recorded,,266
+TX266,2026-03-12,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,4,50,200,10,190,UPI,Recorded,,267
+TX267,2026-03-13,CB01,Campus Bakery,White Bread,Counter Sales,11,40,440,0,440,UPI,Recorded,,268
+TX268,2026-03-13,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,2,50,100,0,100,Online,Recorded,,269
+TX269,2026-03-13,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,3,50,150,20,130,Cash,Recorded,,270
+TX270,2026-03-13,FB02,Family Bakery,White Bread,Counter Sales,9,40,360,10,350,Cash,Recorded,,271
+TX271,2026-03-13,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,10,50,500,20,480,Online,Recorded,,272
+TX272,2026-03-14,CB01,Campus Bakery,White Bread,Counter Sales,11,40,440,0,440,Card,Recorded,,273
+TX273,2026-03-14,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,6,50,300,0,300,Card,Recorded,,274
+TX274,2026-03-14,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,4,50,200,40,160,Cash,Recorded,,275
+TX275,2026-03-14,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,9,50,450,30,420,Card,Recorded,,276
+TX276,2026-03-15,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,5,50,250,10,240,Cash,Recorded,,277
+TX277,2026-03-15,CB01,Campus Bakery,White Bread,Counter Sales,1,40,40,10,30,Online,Recorded,,278
+TX278,2026-03-15,FB02,Family Bakery,White Bread,Counter Sales,4,40,160,10,150,UPI,Recorded,,279
+TX279,2026-03-15,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,11,50,550,30,520,UPI,Recorded,,280
+TX280,2026-03-16,CB01,Campus Bakery,White Bread,Online Orders,1,40,40,20,20,Online,Recorded,,281
+TX281,2026-03-16,CB01,Campus Bakery,White Bread,Online Orders,7,40,280,0,280,Card,Recorded,,282
+TX282,2026-03-16,FB02,Family Bakery,White Bread,Online Orders,1,40,40,10,30,Online,Recorded,,283
+TX283,2026-03-16,FB02,Family Bakery,White Bread,Counter Sales,7,40,280,0,280,Card,Recorded,,284
+TX284,2026-03-16,FB02,Family Bakery,Whole Wheat Bread,Online Orders,5,50,250,30,220,Card,Recorded,,285
+TX285,2026-03-17,CB01,Campus Bakery,White Bread,Counter Sales,10,40,400,0,400,Online,Recorded,,286
+TX286,2026-03-17,FB02,Family Bakery,White Bread,Online Orders,10,40,400,0,400,Card,Recorded,,287
+TX287,2026-03-18,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,1,50,50,0,50,Cash,Recorded,,288
+TX288,2026-03-18,CB01,Campus Bakery,White Bread,Online Orders,7,40,280,20,260,Card,Recorded,,289
+TX289,2026-03-18,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,2,50,100,20,80,Cash,Recorded,,290
+TX290,2026-03-18,FB02,Family Bakery,White Bread,Counter Sales,6,40,240,0,240,Cash,Recorded,,291
+TX291,2026-03-18,FB02,Family Bakery,Whole Wheat Bread,Online Orders,12,50,600,0,600,Cash,Recorded,,292
+TX292,2026-03-19,CB01,Campus Bakery,White Bread,Online Orders,4,40,160,0,160,Cash,Recorded,,293
+TX293,2026-03-19,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,5,50,250,10,240,UPI,Recorded,,294
+TX294,2026-03-19,FB02,Family Bakery,White Bread,Online Orders,12,40,480,10,470,UPI,Recorded,,295
+TX295,2026-03-19,FB02,Family Bakery,White Bread,Counter Sales,8,40,320,0,320,UPI,Recorded,,296
+TX296,2026-03-20,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,5,50,250,40,210,Online,Recorded,,297
+TX297,2026-03-20,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,1,50,50,30,20,Online,Recorded,,298
+TX298,2026-03-20,FB02,Family Bakery,White Bread,Online Orders,5,40,200,20,180,Online,Recorded,,299
+TX299,2026-03-20,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,5,50,250,0,250,UPI,Recorded,,300
+TX300,2026-03-21,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,11,50,550,30,520,Card,Recorded,,301
+TX301,2026-03-21,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,3,50,150,0,150,UPI,Recorded,,302
+TX302,2026-03-21,FB02,Family Bakery,Whole Wheat Bread,Online Orders,8,50,400,20,380,UPI,Recorded,,303
+TX303,2026-03-21,FB02,Family Bakery,White Bread,Counter Sales,6,40,240,0,240,Cash,Recorded,,304
+TX304,2026-03-22,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,12,50,600,0,600,Cash,Recorded,,305
+TX305,2026-03-22,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,9,50,450,0,450,UPI,Recorded,,306
+TX306,2026-03-22,FB02,Family Bakery,White Bread,Counter Sales,5,40,200,0,200,Online,Recorded,,307
+TX307,2026-03-22,FB02,Family Bakery,Whole Wheat Bread,Online Orders,9,50,450,10,440,UPI,Recorded,,308
+TX308,2026-03-23,CB01,Campus Bakery,White Bread,Counter Sales,2,40,80,40,40,Online,Recorded,,309
+TX309,2026-03-23,FB02,Family Bakery,White Bread,Counter Sales,11,40,440,30,410,UPI,Recorded,,310
+TX310,2026-03-24,CB01,Campus Bakery,White Bread,Counter Sales,3,40,120,0,120,UPI,Recorded,,311
+TX311,2026-03-24,FB02,Family Bakery,White Bread,Online Orders,9,40,360,20,340,Cash,Recorded,,312
+TX312,2026-03-24,FB02,Family Bakery,Whole Wheat Bread,Online Orders,3,50,150,10,140,Cash,Recorded,,313
+TX313,2026-03-25,CB01,Campus Bakery,White Bread,Counter Sales,8,40,320,30,290,UPI,Recorded,,314
+TX314,2026-03-25,FB02,Family Bakery,White Bread,Counter Sales,12,40,480,10,470,Cash,Recorded,,315
+TX315,2026-03-26,CB01,Campus Bakery,White Bread,Counter Sales,7,40,280,0,280,Online,Recorded,,316
+TX316,2026-03-26,FB02,Family Bakery,Whole Wheat Bread,Online Orders,12,50,600,0,600,Card,Recorded,,317
+TX317,2026-03-26,FB02,Family Bakery,Whole Wheat Bread,Online Orders,11,50,550,10,540,Online,Recorded,,318
+TX318,2026-03-27,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,11,50,550,0,550,Online,Recorded,,319
+TX319,2026-03-27,CB01,Campus Bakery,White Bread,Online Orders,9,40,360,10,350,Cash,Recorded,,320
+TX320,2026-03-27,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,3,50,150,0,150,Card,Recorded,,321
+TX321,2026-03-27,FB02,Family Bakery,White Bread,Online Orders,4,40,160,0,160,Online,Recorded,,322
+TX322,2026-03-27,FB02,Family Bakery,White Bread,Counter Sales,11,40,440,0,440,UPI,Recorded,,323
+TX323,2026-03-27,FB02,Family Bakery,Whole Wheat Bread,Online Orders,11,50,550,0,550,Cash,Recorded,,324
+TX324,2026-03-28,CB01,Campus Bakery,White Bread,Online Orders,6,40,240,40,200,Cash,Recorded,,325
+TX325,2026-03-28,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,3,50,150,30,120,Card,Recorded,,326
+TX326,2026-03-28,FB02,Family Bakery,White Bread,Online Orders,4,40,160,40,120,Online,Recorded,,327
+TX327,2026-03-28,FB02,Family Bakery,Whole Wheat Bread,Online Orders,3,50,150,30,120,Cash,Recorded,,328
+TX328,2026-03-28,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,3,50,150,30,120,Online,Recorded,,329
+TX329,2026-03-29,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,12,50,600,0,600,Cash,Recorded,,330
+TX330,2026-03-29,FB02,Family Bakery,White Bread,Counter Sales,11,40,440,30,410,Card,Recorded,,331
+TX331,2026-03-29,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,1,50,50,0,50,Card,Recorded,,332
+TX332,2026-03-29,FB02,Family Bakery,Whole Wheat Bread,Online Orders,11,50,550,40,510,UPI,Recorded,,333
+TX333,2026-03-30,CB01,Campus Bakery,White Bread,Counter Sales,10,40,400,0,400,Cash,Recorded,,334
+TX334,2026-03-30,CB01,Campus Bakery,White Bread,Online Orders,9,40,360,0,360,Card,Recorded,,335
+TX335,2026-03-30,CB01,Campus Bakery,White Bread,Counter Sales,7,40,280,20,260,Cash,Recorded,,336
+TX336,2026-03-30,FB02,Family Bakery,White Bread,Counter Sales,7,40,280,30,250,Card,Recorded,,337
+TX337,2026-03-30,FB02,Family Bakery,Whole Wheat Bread,Online Orders,4,50,200,40,160,Online,Recorded,,338
+TX338,2026-03-31,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,6,50,300,30,270,Card,Recorded,,339
+TX339,2026-03-31,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,3,50,150,0,150,Cash,Recorded,,340
+TX340,2026-03-31,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,3,50,150,0,150,UPI,Recorded,,341
+TX341,2026-04-01,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,10,50,500,30,470,Card,Recorded,,342
+TX342,2026-04-01,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,12,50,600,10,590,UPI,Recorded,,343
+TX343,2026-04-01,FB02,Family Bakery,White Bread,Counter Sales,2,40,80,0,80,UPI,Recorded,,344
+TX344,2026-04-02,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,3,50,150,30,120,UPI,Recorded,,345
+TX345,2026-04-02,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,1,50,50,40,10,Cash,Recorded,,346
+TX346,2026-04-02,FB02,Family Bakery,White Bread,Online Orders,6,40,240,0,240,Online,Recorded,,347
+TX347,2026-04-02,FB02,Family Bakery,White Bread,Online Orders,9,40,360,20,340,Cash,Recorded,,348
+TX348,2026-04-02,FB02,Family Bakery,Whole Wheat Bread,Online Orders,10,50,500,0,500,Online,Recorded,,349
+TX349,2026-04-03,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,9,50,450,30,420,Cash,Recorded,,350
+TX350,2026-04-03,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,2,50,100,0,100,UPI,Recorded,,351
+TX351,2026-04-03,CB01,Campus Bakery,White Bread,Counter Sales,6,40,240,40,200,Cash,Recorded,,352
+TX352,2026-04-03,FB02,Family Bakery,White Bread,Online Orders,11,40,440,0,440,Card,Recorded,,353
+TX353,2026-04-03,FB02,Family Bakery,White Bread,Online Orders,4,40,160,40,120,Cash,Recorded,,354
+TX354,2026-04-03,FB02,Family Bakery,Whole Wheat Bread,Online Orders,10,50,500,20,480,Cash,Recorded,,355
+TX355,2026-04-04,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,12,50,600,20,580,Online,Recorded,,356
+TX356,2026-04-04,FB02,Family Bakery,White Bread,Online Orders,2,40,80,0,80,Online,Recorded,,357
+TX357,2026-04-04,FB02,Family Bakery,White Bread,Online Orders,10,40,400,30,370,Online,Recorded,,358
+TX358,2026-04-05,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,2,50,100,0,100,Cash,Recorded,,359
+TX359,2026-04-05,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,2,50,100,20,80,Online,Recorded,,360
+TX360,2026-04-05,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,12,50,600,0,600,Card,Recorded,,361
+TX361,2026-04-05,FB02,Family Bakery,White Bread,Online Orders,12,40,480,0,480,UPI,Recorded,,362
+TX362,2026-04-05,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,9,50,450,40,410,Cash,Recorded,,363
+TX363,2026-04-06,CB01,Campus Bakery,White Bread,Online Orders,3,40,120,40,80,Online,Recorded,,364
+TX364,2026-04-06,CB01,Campus Bakery,White Bread,Counter Sales,6,40,240,30,210,UPI,Recorded,,365
+TX365,2026-04-06,FB02,Family Bakery,Whole Wheat Bread,Online Orders,4,50,200,10,190,UPI,Recorded,,366
+TX366,2026-04-06,FB02,Family Bakery,White Bread,Online Orders,8,40,320,30,290,Online,Recorded,,367
+TX367,2026-04-07,CB01,Campus Bakery,White Bread,Online Orders,6,40,240,0,240,Online,Recorded,,368
+TX368,2026-04-07,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,7,50,350,20,330,UPI,Recorded,,369
+TX369,2026-04-07,CB01,Campus Bakery,White Bread,Online Orders,2,40,80,40,40,Online,Recorded,,370
+TX370,2026-04-07,FB02,Family Bakery,White Bread,Counter Sales,6,40,240,0,240,Cash,Recorded,,371
+TX371,2026-04-07,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,7,50,350,30,320,Card,Recorded,,372
+TX372,2026-04-07,FB02,Family Bakery,White Bread,Counter Sales,8,40,320,20,300,Online,Recorded,,373
+TX373,2026-04-08,CB01,Campus Bakery,White Bread,Counter Sales,8,40,320,40,280,Online,Recorded,,374
+TX374,2026-04-08,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,5,50,250,10,240,Online,Recorded,,375
+TX375,2026-04-08,FB02,Family Bakery,Whole Wheat Bread,Online Orders,9,50,450,30,420,Online,Recorded,,376
+TX376,2026-04-08,FB02,Family Bakery,White Bread,Counter Sales,9,40,360,0,360,Cash,Recorded,,377
+TX377,2026-04-09,CB01,Campus Bakery,White Bread,Counter Sales,9,40,360,0,360,Cash,Recorded,,378
+TX378,2026-04-09,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,11,50,550,0,550,UPI,Recorded,,379
+TX379,2026-04-09,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,6,50,300,0,300,UPI,Recorded,,380
+TX380,2026-04-09,FB02,Family Bakery,White Bread,Counter Sales,7,40,280,0,280,Card,Recorded,,381
+TX381,2026-04-09,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,3,50,150,10,140,Card,Recorded,,382
+TX382,2026-04-09,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,6,50,300,30,270,UPI,Recorded,,383
+TX383,2026-04-10,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,10,50,500,40,460,UPI,Recorded,,384
+TX384,2026-04-10,CB01,Campus Bakery,White Bread,Counter Sales,8,40,320,20,300,Online,Recorded,,385
+TX385,2026-04-10,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,2,50,100,0,100,Online,Recorded,,386
+TX386,2026-04-10,FB02,Family Bakery,White Bread,Counter Sales,6,40,240,0,240,Cash,Recorded,,387
+TX387,2026-04-11,CB01,Campus Bakery,White Bread,Counter Sales,12,40,480,20,460,Card,Recorded,,388
+TX388,2026-04-11,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,8,50,400,0,400,UPI,Recorded,,389
+TX389,2026-04-11,FB02,Family Bakery,Whole Wheat Bread,Online Orders,2,50,100,10,90,Online,Recorded,,390
+TX390,2026-04-12,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,9,50,450,40,410,Cash,Recorded,,391
+TX391,2026-04-12,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,8,50,400,0,400,Cash,Recorded,,392
+TX392,2026-04-12,FB02,Family Bakery,White Bread,Counter Sales,6,40,240,0,240,UPI,Recorded,,393
+TX393,2026-04-12,FB02,Family Bakery,Whole Wheat Bread,Online Orders,1,50,50,10,40,UPI,Recorded,,394
+TX394,2026-04-12,FB02,Family Bakery,White Bread,Online Orders,11,40,440,0,440,Cash,Recorded,,395
+TX395,2026-04-13,CB01,Campus Bakery,White Bread,Online Orders,6,40,240,40,200,Cash,Recorded,,396
+TX396,2026-04-13,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,3,50,150,30,120,Card,Recorded,,397
+TX397,2026-04-13,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,1,50,50,30,20,Card,Recorded,,398
+TX398,2026-04-13,FB02,Family Bakery,White Bread,Online Orders,2,40,80,0,80,Card,Recorded,,399
+TX399,2026-04-13,FB02,Family Bakery,Whole Wheat Bread,Online Orders,2,50,100,40,60,Online,Recorded,,400
+TX400,2026-04-14,CB01,Campus Bakery,White Bread,Counter Sales,11,40,440,0,440,Cash,Recorded,,401
+TX401,2026-04-14,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,11,50,550,40,510,Cash,Recorded,,402
+TX402,2026-04-14,FB02,Family Bakery,White Bread,Online Orders,10,40,400,30,370,UPI,Recorded,,403
+TX403,2026-04-14,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,11,50,550,30,520,Online,Recorded,,404
+TX404,2026-04-15,CB01,Campus Bakery,White Bread,Counter Sales,9,40,360,0,360,Online,Recorded,,405
+TX405,2026-04-15,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,2,50,100,20,80,Online,Recorded,,406
+TX406,2026-04-15,FB02,Family Bakery,White Bread,Online Orders,5,40,200,30,170,Card,Recorded,,407
+TX407,2026-04-15,FB02,Family Bakery,White Bread,Online Orders,5,40,200,30,170,Cash,Recorded,,408
+TX408,2026-04-15,FB02,Family Bakery,White Bread,Counter Sales,9,40,360,30,330,Cash,Recorded,,409
+TX409,2026-04-16,CB01,Campus Bakery,White Bread,Online Orders,6,40,240,30,210,Cash,Recorded,,410
+TX410,2026-04-16,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,3,50,150,0,150,Card,Recorded,,411
+TX411,2026-04-16,FB02,Family Bakery,Whole Wheat Bread,Online Orders,10,50,500,10,490,Online,Recorded,,412
+TX412,2026-04-16,FB02,Family Bakery,Whole Wheat Bread,Online Orders,3,50,150,0,150,Cash,Recorded,,413
+TX413,2026-04-17,CB01,Campus Bakery,White Bread,Online Orders,2,40,80,0,80,UPI,Recorded,,414
+TX414,2026-04-17,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,6,50,300,10,290,Cash,Recorded,,415
+TX415,2026-04-17,FB02,Family Bakery,White Bread,Counter Sales,1,40,40,40,0,UPI,Recorded,,416
+TX416,2026-04-18,CB01,Campus Bakery,White Bread,Online Orders,9,40,360,30,330,Cash,Recorded,,417
+TX417,2026-04-18,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,1,50,50,10,40,UPI,Recorded,,418
+TX418,2026-04-18,FB02,Family Bakery,White Bread,Counter Sales,2,40,80,0,80,Online,Recorded,,419
+TX419,2026-04-18,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,12,50,600,0,600,UPI,Recorded,,420
+TX420,2026-04-19,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,2,50,100,0,100,Online,Recorded,,421
+TX421,2026-04-19,CB01,Campus Bakery,White Bread,Online Orders,5,40,200,40,160,Cash,Recorded,,422
+TX422,2026-04-19,FB02,Family Bakery,White Bread,Counter Sales,5,40,200,30,170,Card,Recorded,,423
+TX423,2026-04-19,FB02,Family Bakery,White Bread,Counter Sales,8,40,320,0,320,Online,Recorded,,424
+TX424,2026-04-19,FB02,Family Bakery,Whole Wheat Bread,Online Orders,7,50,350,20,330,Cash,Recorded,,425
+TX425,2026-04-20,CB01,Campus Bakery,White Bread,Counter Sales,3,40,120,30,90,Online,Recorded,,426
+TX426,2026-04-20,FB02,Family Bakery,Whole Wheat Bread,Online Orders,9,50,450,40,410,UPI,Recorded,,427
+TX427,2026-04-21,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,9,50,450,40,410,UPI,Recorded,,428
+TX428,2026-04-21,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,10,50,500,0,500,Card,Recorded,,429
+TX429,2026-04-21,FB02,Family Bakery,White Bread,Counter Sales,11,40,440,0,440,Cash,Recorded,,430
+TX430,2026-04-21,FB02,Family Bakery,White Bread,Online Orders,6,40,240,0,240,Online,Recorded,,431
+TX431,2026-04-22,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,2,50,100,0,100,Card,Recorded,,432
+TX432,2026-04-22,CB01,Campus Bakery,White Bread,Counter Sales,12,40,480,0,480,UPI,Recorded,,433
+TX433,2026-04-22,CB01,Campus Bakery,White Bread,Online Orders,5,40,200,30,170,Card,Recorded,,434
+TX434,2026-04-22,FB02,Family Bakery,White Bread,Online Orders,8,40,320,0,320,Card,Recorded,,435
+TX435,2026-04-22,FB02,Family Bakery,White Bread,Online Orders,6,40,240,20,220,Online,Recorded,,436
+TX436,2026-04-23,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,10,50,500,20,480,Card,Recorded,,437
+TX437,2026-04-23,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,7,50,350,20,330,UPI,Recorded,,438
+TX438,2026-04-24,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,8,50,400,20,380,Online,Recorded,,439
+TX439,2026-04-24,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,12,50,600,0,600,UPI,Recorded,,440
+TX440,2026-04-24,FB02,Family Bakery,White Bread,Counter Sales,5,40,200,10,190,Cash,Recorded,,441
+TX441,2026-04-24,FB02,Family Bakery,White Bread,Counter Sales,6,40,240,0,240,UPI,Recorded,,442
+TX442,2026-04-24,FB02,Family Bakery,White Bread,Online Orders,5,40,200,10,190,Online,Recorded,,443
+TX443,2026-04-25,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,10,50,500,0,500,UPI,Recorded,,444
+TX444,2026-04-25,CB01,Campus Bakery,White Bread,Online Orders,12,40,480,0,480,Card,Recorded,,445
+TX445,2026-04-25,FB02,Family Bakery,White Bread,Online Orders,5,40,200,0,200,UPI,Recorded,,446
+TX446,2026-04-25,FB02,Family Bakery,White Bread,Online Orders,2,40,80,0,80,Online,Recorded,,447
+TX447,2026-04-25,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,4,50,200,0,200,Online,Recorded,,448
+TX448,2026-04-26,CB01,Campus Bakery,White Bread,Counter Sales,5,40,200,0,200,Card,Recorded,,449
+TX449,2026-04-26,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,8,50,400,10,390,Card,Recorded,,450
+TX450,2026-04-26,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,1,50,50,40,10,Cash,Recorded,,451
+TX451,2026-04-26,FB02,Family Bakery,Whole Wheat Bread,Online Orders,2,50,100,0,100,UPI,Recorded,,452
+TX452,2026-04-27,CB01,Campus Bakery,White Bread,Counter Sales,4,40,160,0,160,Cash,Recorded,,453
+TX453,2026-04-27,CB01,Campus Bakery,White Bread,Online Orders,10,40,400,0,400,Online,Recorded,,454
+TX454,2026-04-27,FB02,Family Bakery,Whole Wheat Bread,Online Orders,11,50,550,30,520,Card,Recorded,,455
+TX455,2026-04-27,FB02,Family Bakery,White Bread,Online Orders,2,40,80,0,80,Card,Recorded,,456
+TX456,2026-04-27,FB02,Family Bakery,White Bread,Online Orders,8,40,320,0,320,Card,Recorded,,457
+TX457,2026-04-28,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,2,50,100,0,100,Card,Recorded,,458
+TX458,2026-04-28,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,3,50,150,40,110,Card,Recorded,,459
+TX459,2026-04-28,FB02,Family Bakery,Whole Wheat Bread,Online Orders,7,50,350,40,310,Card,Recorded,,460
+TX460,2026-04-28,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,11,50,550,30,520,UPI,Recorded,,461
+TX461,2026-04-28,FB02,Family Bakery,White Bread,Counter Sales,1,40,40,10,30,Cash,Recorded,,462
+TX462,2026-04-29,CB01,Campus Bakery,White Bread,Online Orders,4,40,160,0,160,Cash,Recorded,,463
+TX463,2026-04-29,CB01,Campus Bakery,White Bread,Counter Sales,11,40,440,10,430,Card,Recorded,,464
+TX464,2026-04-29,FB02,Family Bakery,White Bread,Counter Sales,11,40,440,0,440,Cash,Recorded,,465
+TX465,2026-04-29,FB02,Family Bakery,White Bread,Counter Sales,7,40,280,30,250,Card,Recorded,,466
+TX466,2026-04-30,CB01,Campus Bakery,White Bread,Online Orders,3,40,120,30,90,Cash,Recorded,,467
+TX467,2026-04-30,CB01,Campus Bakery,White Bread,Online Orders,5,40,200,0,200,Cash,Recorded,,468
+TX468,2026-04-30,CB01,Campus Bakery,White Bread,Counter Sales,2,40,80,0,80,Card,Recorded,,469
+TX469,2026-04-30,FB02,Family Bakery,White Bread,Online Orders,1,40,40,0,40,Cash,Recorded,,470
+TX470,2026-04-30,FB02,Family Bakery,White Bread,Online Orders,11,40,440,40,400,Card,Recorded,,471
+TX471,2026-04-30,FB02,Family Bakery,Whole Wheat Bread,Online Orders,9,50,450,10,440,Card,Recorded,,472
+TX472,2026-05-01,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,5,50,250,20,230,Card,Recorded,,473
+TX473,2026-05-01,CB01,Campus Bakery,White Bread,Online Orders,11,40,440,30,410,Card,Recorded,,474
+TX474,2026-05-01,FB02,Family Bakery,Whole Wheat Bread,Online Orders,8,50,400,40,360,Cash,Recorded,,475
+TX475,2026-05-01,FB02,Family Bakery,Whole Wheat Bread,Online Orders,9,50,450,30,420,Cash,Recorded,,476
+TX476,2026-05-02,CB01,Campus Bakery,White Bread,Online Orders,2,40,80,10,70,Cash,Recorded,,477
+TX477,2026-05-02,CB01,Campus Bakery,White Bread,Online Orders,4,40,160,0,160,Cash,Recorded,,478
+TX478,2026-05-02,FB02,Family Bakery,White Bread,Online Orders,6,40,240,10,230,Online,Recorded,,479
+TX479,2026-05-02,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,10,50,500,20,480,Card,Recorded,,480
+TX480,2026-05-03,CB01,Campus Bakery,White Bread,Counter Sales,4,40,160,30,130,UPI,Recorded,,481
+TX481,2026-05-03,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,5,50,250,20,230,Online,Recorded,,482
+TX482,2026-05-03,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,9,50,450,40,410,Online,Recorded,,483
+TX483,2026-05-03,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,4,50,200,30,170,Cash,Recorded,,484
+TX484,2026-05-03,FB02,Family Bakery,White Bread,Online Orders,3,40,120,0,120,Online,Recorded,,485
+TX485,2026-05-03,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,9,50,450,0,450,Online,Recorded,,486
+TX486,2026-05-04,CB01,Campus Bakery,White Bread,Online Orders,12,40,480,40,440,Cash,Recorded,,487
+TX487,2026-05-04,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,11,50,550,40,510,Online,Recorded,,488
+TX488,2026-05-04,FB02,Family Bakery,Whole Wheat Bread,Online Orders,12,50,600,0,600,UPI,Recorded,,489
+TX489,2026-05-04,FB02,Family Bakery,Whole Wheat Bread,Online Orders,11,50,550,30,520,Online,Recorded,,490
+TX490,2026-05-05,CB01,Campus Bakery,White Bread,Counter Sales,4,40,160,30,130,UPI,Recorded,,491
+TX491,2026-05-05,CB01,Campus Bakery,White Bread,Counter Sales,1,40,40,0,40,Cash,Recorded,,492
+TX492,2026-05-05,FB02,Family Bakery,White Bread,Counter Sales,7,40,280,20,260,UPI,Recorded,,493
+TX493,2026-05-05,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,6,50,300,20,280,UPI,Recorded,,494
+TX494,2026-05-06,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,6,50,300,0,300,Online,Recorded,,495
+TX495,2026-05-06,CB01,Campus Bakery,White Bread,Counter Sales,10,40,400,0,400,Cash,Recorded,,496
+TX496,2026-05-06,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,12,50,600,10,590,UPI,Recorded,,497
+TX497,2026-05-06,FB02,Family Bakery,Whole Wheat Bread,Online Orders,6,50,300,40,260,Card,Recorded,,498
+TX498,2026-05-06,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,3,50,150,0,150,Cash,Recorded,,499
+TX499,2026-05-06,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,11,50,550,0,550,Online,Recorded,,500
+TX500,2026-05-07,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,9,50,450,10,440,Card,Recorded,,501
+TX501,2026-05-07,CB01,Campus Bakery,White Bread,Online Orders,8,40,320,0,320,UPI,Recorded,,502
+TX502,2026-05-07,CB01,Campus Bakery,White Bread,Counter Sales,3,40,120,40,80,UPI,Recorded,,503
+TX503,2026-05-07,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,1,50,50,10,40,Card,Recorded,,504
+TX504,2026-05-08,CB01,Campus Bakery,White Bread,Counter Sales,8,40,320,30,290,UPI,Recorded,,505
+TX505,2026-05-08,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,11,50,550,0,550,Online,Recorded,,506
+TX506,2026-05-08,FB02,Family Bakery,White Bread,Counter Sales,3,40,120,30,90,Online,Recorded,,507
+TX507,2026-05-08,FB02,Family Bakery,White Bread,Online Orders,4,40,160,0,160,Card,Recorded,,508
+TX508,2026-05-08,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,4,50,200,20,180,UPI,Recorded,,509
+TX509,2026-05-09,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,2,50,100,0,100,UPI,Recorded,,510
+TX510,2026-05-09,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,4,50,200,0,200,Cash,Recorded,,511
+TX511,2026-05-09,CB01,Campus Bakery,White Bread,Online Orders,11,40,440,0,440,UPI,Recorded,,512
+TX512,2026-05-09,FB02,Family Bakery,White Bread,Online Orders,4,40,160,0,160,UPI,Recorded,,513
+TX513,2026-05-10,CB01,Campus Bakery,White Bread,Counter Sales,4,40,160,0,160,Card,Recorded,,514
+TX514,2026-05-10,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,3,50,150,40,110,Card,Recorded,,515
+TX515,2026-05-10,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,8,50,400,20,380,Card,Recorded,,516
+TX516,2026-05-10,FB02,Family Bakery,White Bread,Counter Sales,6,40,240,10,230,Online,Recorded,,517
+TX517,2026-05-11,CB01,Campus Bakery,White Bread,Counter Sales,7,40,280,0,280,Cash,Recorded,,518
+TX518,2026-05-11,FB02,Family Bakery,White Bread,Online Orders,12,40,480,40,440,Online,Recorded,,519
+TX519,2026-05-11,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,2,50,100,0,100,Cash,Recorded,,520
+TX520,2026-05-12,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,6,50,300,20,280,UPI,Recorded,,521
+TX521,2026-05-12,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,12,50,600,40,560,UPI,Recorded,,522
+TX522,2026-05-12,FB02,Family Bakery,White Bread,Counter Sales,1,40,40,40,0,Cash,Recorded,,523
+TX523,2026-05-12,FB02,Family Bakery,Whole Wheat Bread,Online Orders,6,50,300,0,300,UPI,Recorded,,524
+TX524,2026-05-12,FB02,Family Bakery,White Bread,Online Orders,11,40,440,0,440,Card,Recorded,,525
+TX525,2026-05-13,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,5,50,250,0,250,Cash,Recorded,,526
+TX526,2026-05-13,CB01,Campus Bakery,White Bread,Online Orders,2,40,80,20,60,Card,Recorded,,527
+TX527,2026-05-13,FB02,Family Bakery,Whole Wheat Bread,Online Orders,5,50,250,40,210,Online,Recorded,,528
+TX528,2026-05-13,FB02,Family Bakery,Whole Wheat Bread,Online Orders,11,50,550,0,550,Online,Recorded,,529
+TX529,2026-05-13,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,11,50,550,0,550,Online,Recorded,,530
+TX530,2026-05-14,CB01,Campus Bakery,White Bread,Online Orders,8,40,320,0,320,Card,Recorded,,531
+TX531,2026-05-14,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,9,50,450,20,430,Card,Recorded,,532
+TX532,2026-05-14,FB02,Family Bakery,White Bread,Counter Sales,3,40,120,0,120,Online,Recorded,,533
+TX533,2026-05-14,FB02,Family Bakery,White Bread,Counter Sales,9,40,360,40,320,Online,Recorded,,534
+TX534,2026-05-15,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,2,50,100,10,90,Cash,Recorded,,535
+TX535,2026-05-15,CB01,Campus Bakery,White Bread,Counter Sales,7,40,280,0,280,UPI,Recorded,,536
+TX536,2026-05-15,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,3,50,150,30,120,Online,Recorded,,537
+TX537,2026-05-15,FB02,Family Bakery,White Bread,Counter Sales,5,40,200,30,170,Cash,Recorded,,538
+TX538,2026-05-16,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,3,50,150,40,110,UPI,Recorded,,539
+TX539,2026-05-16,FB02,Family Bakery,White Bread,Counter Sales,8,40,320,10,310,Online,Recorded,,540
+TX540,2026-05-16,FB02,Family Bakery,Whole Wheat Bread,Online Orders,5,50,250,0,250,Cash,Recorded,,541
+TX541,2026-05-17,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,5,50,250,0,250,UPI,Recorded,,542
+TX542,2026-05-17,CB01,Campus Bakery,White Bread,Online Orders,12,40,480,30,450,UPI,Recorded,,543
+TX543,2026-05-17,FB02,Family Bakery,White Bread,Counter Sales,9,40,360,0,360,UPI,Recorded,,544
+TX544,2026-05-17,FB02,Family Bakery,White Bread,Online Orders,12,40,480,10,470,Online,Recorded,,545
+TX545,2026-05-18,CB01,Campus Bakery,White Bread,Counter Sales,4,40,160,20,140,UPI,Recorded,,546
+TX546,2026-05-18,CB01,Campus Bakery,White Bread,Online Orders,5,40,200,40,160,Cash,Recorded,,547
+TX547,2026-05-18,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,7,50,350,30,320,Card,Recorded,,548
+TX548,2026-05-18,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,11,50,550,20,530,Card,Recorded,,549
+TX549,2026-05-18,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,3,50,150,30,120,UPI,Recorded,,550
+TX550,2026-05-19,CB01,Campus Bakery,White Bread,Online Orders,3,40,120,0,120,Card,Recorded,,551
+TX551,2026-05-19,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,3,50,150,0,150,UPI,Recorded,,552
+TX552,2026-05-19,FB02,Family Bakery,White Bread,Online Orders,4,40,160,0,160,UPI,Recorded,,553
+TX553,2026-05-19,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,9,50,450,40,410,Cash,Recorded,,554
+TX554,2026-05-19,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,7,50,350,40,310,Card,Recorded,,555
+TX555,2026-05-20,CB01,Campus Bakery,White Bread,Counter Sales,4,40,160,20,140,UPI,Recorded,,556
+TX556,2026-05-20,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,5,50,250,40,210,Online,Recorded,,557
+TX557,2026-05-20,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,6,50,300,40,260,Card,Recorded,,558
+TX558,2026-05-20,FB02,Family Bakery,White Bread,Online Orders,1,40,40,0,40,Online,Recorded,,559
+TX559,2026-05-21,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,12,50,600,0,600,Online,Recorded,,560
+TX560,2026-05-21,CB01,Campus Bakery,White Bread,Counter Sales,8,40,320,10,310,Cash,Recorded,,561
+TX561,2026-05-21,CB01,Campus Bakery,White Bread,Online Orders,5,40,200,0,200,Online,Recorded,,562
+TX562,2026-05-21,FB02,Family Bakery,White Bread,Counter Sales,3,40,120,40,80,UPI,Recorded,,563
+TX563,2026-05-21,FB02,Family Bakery,White Bread,Online Orders,9,40,360,30,330,Card,Recorded,,564
+TX564,2026-05-21,FB02,Family Bakery,White Bread,Counter Sales,10,40,400,20,380,Card,Recorded,,565
+TX565,2026-05-22,CB01,Campus Bakery,White Bread,Online Orders,6,40,240,0,240,Card,Recorded,,566
+TX566,2026-05-22,CB01,Campus Bakery,White Bread,Counter Sales,8,40,320,0,320,Online,Recorded,,567
+TX567,2026-05-22,CB01,Campus Bakery,White Bread,Counter Sales,12,40,480,20,460,Card,Recorded,,568
+TX568,2026-05-22,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,7,50,350,0,350,Cash,Recorded,,569
+TX569,2026-05-22,FB02,Family Bakery,Whole Wheat Bread,Online Orders,2,50,100,40,60,UPI,Recorded,,570
+TX570,2026-05-23,CB01,Campus Bakery,White Bread,Counter Sales,5,40,200,0,200,Cash,Recorded,,571
+TX571,2026-05-23,CB01,Campus Bakery,White Bread,Counter Sales,2,40,80,0,80,UPI,Recorded,,572
+TX572,2026-05-23,FB02,Family Bakery,White Bread,Online Orders,11,40,440,10,430,Cash,Recorded,,573
+TX573,2026-05-23,FB02,Family Bakery,White Bread,Counter Sales,8,40,320,30,290,UPI,Recorded,,574
+TX574,2026-05-23,FB02,Family Bakery,White Bread,Counter Sales,4,40,160,10,150,UPI,Recorded,,575
+TX575,2026-05-24,CB01,Campus Bakery,White Bread,Online Orders,2,40,80,10,70,Online,Recorded,,576
+TX576,2026-05-24,CB01,Campus Bakery,White Bread,Online Orders,10,40,400,30,370,Card,Recorded,,577
+TX577,2026-05-24,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,4,50,200,10,190,UPI,Recorded,,578
+TX578,2026-05-24,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,4,50,200,40,160,Card,Recorded,,579
+TX579,2026-05-24,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,10,50,500,10,490,UPI,Recorded,,580
+TX580,2026-05-25,CB01,Campus Bakery,White Bread,Counter Sales,7,40,280,40,240,UPI,Recorded,,581
+TX581,2026-05-25,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,3,50,150,0,150,UPI,Recorded,,582
+TX582,2026-05-26,CB01,Campus Bakery,White Bread,Counter Sales,10,40,400,30,370,Cash,Recorded,,583
+TX583,2026-05-26,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,12,50,600,10,590,Cash,Recorded,,584
+TX584,2026-05-26,FB02,Family Bakery,Whole Wheat Bread,Online Orders,4,50,200,0,200,UPI,Recorded,,585
+TX585,2026-05-26,FB02,Family Bakery,Whole Wheat Bread,Online Orders,1,50,50,0,50,UPI,Recorded,,586
+TX586,2026-05-27,CB01,Campus Bakery,White Bread,Online Orders,10,40,400,10,390,UPI,Recorded,,587
+TX587,2026-05-27,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,10,50,500,0,500,UPI,Recorded,,588
+TX588,2026-05-27,FB02,Family Bakery,White Bread,Counter Sales,12,40,480,0,480,UPI,Recorded,,589
+TX589,2026-05-27,FB02,Family Bakery,White Bread,Online Orders,5,40,200,10,190,Online,Recorded,,590
+TX590,2026-05-28,CB01,Campus Bakery,White Bread,Online Orders,11,40,440,0,440,Card,Recorded,,591
+TX591,2026-05-28,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,1,50,50,0,50,Card,Recorded,,592
+TX592,2026-05-28,FB02,Family Bakery,Whole Wheat Bread,Online Orders,6,50,300,0,300,Card,Recorded,,593
+TX593,2026-05-28,FB02,Family Bakery,White Bread,Online Orders,11,40,440,0,440,Card,Recorded,,594
+TX594,2026-05-29,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,2,50,100,10,90,Cash,Recorded,,595
+TX595,2026-05-29,CB01,Campus Bakery,White Bread,Counter Sales,1,40,40,0,40,Card,Recorded,,596
+TX596,2026-05-29,FB02,Family Bakery,Whole Wheat Bread,Online Orders,3,50,150,0,150,Cash,Recorded,,597
+TX597,2026-05-30,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,2,50,100,0,100,Online,Recorded,,598
+TX598,2026-05-30,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,9,50,450,30,420,Card,Recorded,,599
+TX599,2026-05-31,CB01,Campus Bakery,White Bread,Online Orders,2,40,80,20,60,Online,Recorded,,600
+TX600,2026-05-31,CB01,Campus Bakery,White Bread,Counter Sales,5,40,200,0,200,Cash,Recorded,,601
+TX601,2026-05-31,FB02,Family Bakery,White Bread,Counter Sales,10,40,400,0,400,UPI,Recorded,,602
+TX602,2026-05-31,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,3,50,150,0,150,UPI,Recorded,,603
+TX603,2026-06-01,CB01,Campus Bakery,White Bread,Counter Sales,10,40,400,30,370,Card,Recorded,,604
+TX604,2026-06-01,CB01,Campus Bakery,White Bread,Counter Sales,10,40,400,30,370,Card,Recorded,,605
+TX605,2026-06-01,FB02,Family Bakery,White Bread,Counter Sales,10,40,400,30,370,Cash,Recorded,,606
+TX606,2026-06-02,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,7,50,350,10,340,Card,Recorded,,607
+TX607,2026-06-02,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,4,50,200,0,200,UPI,Recorded,,608
+TX608,2026-06-02,CB01,Campus Bakery,White Bread,Online Orders,3,40,120,30,90,Cash,Recorded,,609
+TX609,2026-06-02,FB02,Family Bakery,White Bread,Online Orders,9,40,360,10,350,Cash,Recorded,,610
+TX610,2026-06-02,FB02,Family Bakery,White Bread,Counter Sales,4,40,160,0,160,Card,Recorded,,611
+TX611,2026-06-02,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,6,50,300,20,280,UPI,Recorded,,612
+TX612,2026-06-03,CB01,Campus Bakery,White Bread,Online Orders,9,40,360,0,360,Online,Recorded,,613
+TX613,2026-06-03,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,12,50,600,20,580,Card,Recorded,,614
+TX614,2026-06-04,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,9,50,450,30,420,UPI,Recorded,,615
+TX615,2026-06-04,CB01,Campus Bakery,White Bread,Counter Sales,5,40,200,0,200,UPI,Recorded,,616
+TX616,2026-06-04,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,4,50,200,0,200,UPI,Recorded,,617
+TX617,2026-06-04,FB02,Family Bakery,White Bread,Online Orders,1,40,40,0,40,Card,Recorded,,618
+TX618,2026-06-05,CB01,Campus Bakery,White Bread,Counter Sales,7,40,280,20,260,Cash,Recorded,,619
+TX619,2026-06-05,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,9,50,450,0,450,UPI,Recorded,,620
+TX620,2026-06-05,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,5,50,250,20,230,Card,Recorded,,621
+TX621,2026-06-05,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,11,50,550,20,530,Cash,Recorded,,622
+TX622,2026-06-05,FB02,Family Bakery,White Bread,Online Orders,10,40,400,0,400,Card,Recorded,,623
+TX623,2026-06-06,CB01,Campus Bakery,White Bread,Online Orders,10,40,400,40,360,Online,Recorded,,624
+TX624,2026-06-06,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,10,50,500,30,470,Online,Recorded,,625
+TX625,2026-06-06,FB02,Family Bakery,White Bread,Counter Sales,6,40,240,10,230,Card,Recorded,,626
+TX626,2026-06-06,FB02,Family Bakery,Whole Wheat Bread,Online Orders,7,50,350,20,330,Card,Recorded,,627
+TX627,2026-06-07,CB01,Campus Bakery,White Bread,Online Orders,12,40,480,0,480,UPI,Recorded,,628
+TX628,2026-06-07,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,3,50,150,10,140,Cash,Recorded,,629
+TX629,2026-06-07,FB02,Family Bakery,Whole Wheat Bread,Online Orders,9,50,450,40,410,Card,Recorded,,630
+TX630,2026-06-07,FB02,Family Bakery,Whole Wheat Bread,Online Orders,9,50,450,0,450,Online,Recorded,,631
+TX631,2026-06-08,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,9,50,450,40,410,Card,Recorded,,632
+TX632,2026-06-08,CB01,Campus Bakery,White Bread,Online Orders,11,40,440,30,410,Card,Recorded,,633
+TX633,2026-06-08,FB02,Family Bakery,Whole Wheat Bread,Online Orders,12,50,600,30,570,Online,Recorded,,634
+TX634,2026-06-09,CB01,Campus Bakery,White Bread,Counter Sales,9,40,360,0,360,UPI,Recorded,,635
+TX635,2026-06-09,CB01,Campus Bakery,White Bread,Counter Sales,12,40,480,30,450,Cash,Recorded,,636
+TX636,2026-06-09,CB01,Campus Bakery,White Bread,Counter Sales,2,40,80,40,40,UPI,Recorded,,637
+TX637,2026-06-09,FB02,Family Bakery,Whole Wheat Bread,Online Orders,10,50,500,40,460,Online,Recorded,,638
+TX638,2026-06-09,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,4,50,200,40,160,Cash,Recorded,,639
+TX639,2026-06-09,FB02,Family Bakery,White Bread,Online Orders,10,40,400,10,390,Card,Recorded,,640
+TX640,2026-06-10,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,8,50,400,0,400,Online,Recorded,,641
+TX641,2026-06-10,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,3,50,150,30,120,Card,Recorded,,642
+TX642,2026-06-10,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,12,50,600,30,570,Online,Recorded,,643
+TX643,2026-06-10,FB02,Family Bakery,White Bread,Counter Sales,2,40,80,40,40,Card,Recorded,,644
+TX644,2026-06-11,CB01,Campus Bakery,White Bread,Counter Sales,4,40,160,30,130,Card,Recorded,,645
+TX645,2026-06-11,CB01,Campus Bakery,White Bread,Counter Sales,10,40,400,30,370,Card,Recorded,,646
+TX646,2026-06-11,FB02,Family Bakery,White Bread,Online Orders,7,40,280,40,240,Card,Recorded,,647
+TX647,2026-06-12,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,8,50,400,0,400,Cash,Recorded,,648
+TX648,2026-06-12,CB01,Campus Bakery,Whole Wheat Bread,Online Orders,2,50,100,0,100,Online,Recorded,,649
+TX649,2026-06-12,FB02,Family Bakery,White Bread,Counter Sales,9,40,360,10,350,Card,Recorded,,650
+TX650,2026-06-13,CB01,Campus Bakery,Whole Wheat Bread,Counter Sales,6,50,300,0,300,Card,Recorded,,651

@@ -1,0 +1,6 @@
+Transaction_ID,Date,Store_ID,Store_Name,Product,Sales_Channel,Quantity,Unit_Price_INR,Gross_Sales_INR,Discount_INR,Net_Sales_INR,Payment_Method,Record_Status,Review_Note,Source_Row_Number
+TX065,2026-01-08,FB02,Family Bakery,White Bread,Online Orders,6,40,240,0,240,Cash,Recorded,Similar-looking purchase; separate transaction ID and payment,27
+TX041,2026-01-13,FB02,Family Bakery,Whole Wheat Bread,Counter Sales,1,50,50,75,-25,Online,Needs Review,Invalid discount exceeds gross sales; net sales becomes negative,44
+TX052,2026-01-16,CB01,Campus Bakery,White Bread,Online Orders,8,40,320,20,300,Cash,Needs Review,Manual review: verify unusually high quantity and supporting order,53
+TX064,2026-01-18,FB02,Family Bakery,White Bread,Counter Sales,0,40,0,40,-40,Card,Needs Review,Quantity is zero; verify whether this is a valid void/test record,65
+TX065,2026-01-19,CB01,Campus Bakery,White Bread,Online Orders,11,40,440,0,440,UPI,Recorded,,66

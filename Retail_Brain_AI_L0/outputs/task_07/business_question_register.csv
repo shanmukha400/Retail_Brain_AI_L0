@@ -1,0 +1,8 @@
+Business_Question,Answerability,Evidence_or_Limitation
+What are store-wise weekly net sales?,Answerable within valid recorded ledger rows,weekly_store_sales.csv
+How did CB01 change across the selected two weeks?,Answerable within selected scope,week1_week2_comparison.csv
+Which product/channel contributed sales?,Answerable within valid recorded ledger rows,product_weekly_sales.csv; channel_sales.csv
+Was a missing report a zero-sales day?,Not answerable from missing status,Obtain a signed report or manager confirmation.
+Why does a report differ from ledger?,Requires investigation,"Check POS, online orders, cutoff, voids/refunds and report evidence."
+Is this a long-term demand trend?,Not answerable,Synthetic educational dataset; limited evidence.
+Was a same-looking distinct-ID purchase a duplicate?,Requires evidence,Inspect receipt/order references; do not infer duplicate from similarity.

@@ -1,0 +1,3 @@
+Week,Valid_Transaction_Rows,Quantity,Net_Sales_INR,Store_ID,Change_vs_previous_INR,Percent_Change_vs_previous
+2026-01-05/2026-01-11,16,88,3450,CB01,,
+2026-01-12/2026-01-18,13,75,2850,CB01,-600,-17.391304347826086
